@@ -1,0 +1,70 @@
+/* app.css - Styling for Student Management System Components */
+
+/* General App container */
+.app {
+font-family: Arial, sans-serif;
+margin: 20px;
+padding: 10px;
+background-color: #f0f4f8;
+color: #333;
+}
+
+/* Header styling */
+.header {
+background-color: #4CAF50;
+color: white;
+padding: 20px;
+text-align: center;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+
+.header h1 {
+margin: 0;
+font-size: 2em;
+}
+
+.header p {
+margin: 5px 0 0;
+font-size: 1.2em;
+}
+
+/* App Title */
+.app h1 {
+text-align: center;
+color: #333;
+margin-bottom: 20px;
+}
+
+/* Student & Teacher styling */
+.student, .teacher {
+background-color: #fff;
+padding: 15px 20px;
+border-radius: 8px;
+margin-bottom: 20px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.student h2, .teacher h2 {
+color: #4CAF50;
+margin-bottom: 10px;
+}
+
+.student p, .teacher p {
+margin: 5px 0;
+line-height: 1.5;
+}
+
+/* Footer styling */
+.footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 15px;
+border-radius: 8px;
+margin-top: 20px;
+}
+
+.footer p {
+margin: 5px 0;
+}
